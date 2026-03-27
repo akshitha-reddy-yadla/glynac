@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.eggs/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+# Ignore Docker's build context files that are not part of the source code
+# .dockerignore is usually committed, but if you have temporary ones, you can add them.
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Database (if local SQLite or other local DBs are used, though not primary for this project)
+*.sqlite
+*.db
+
+# Test / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# dlt specific (if any local state is generated outside of .dlt folder)
+.dlt/
